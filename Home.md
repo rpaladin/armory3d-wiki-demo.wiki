@@ -21,11 +21,11 @@ Feel welcome to add your own Armory-made games to this list!
 | Made by *porchman* | Made by *Hreez* |
 | [itch.io](https://porchman.itch.io/snorkel-explorer) \| [Discourse Thread](https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237) | [Play in Browser](https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05/) |
 
-| Obstacle Roads! | Cubuesque |
+| Cubuesque  | Obstacle Roads! |
 | --- | --- |
-| [<img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!">](https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads) | [<img src="https://img.itch.zone/aW1hZ2UvNjUxODMzLzM1NDQ4MjYucG5n/original/wRAbGc.png" width="512" alt="Cubuesque">](https://mokauno.itch.io/cubuesque) |
-| Made by *GA Development* | Made by *mokauno* |
-| [itch.io](https://mokauno.itch.io/cubuesque) | [Forum post](https://forums.armory3d.org/t/cubuesque-project/4057) \| [Google Play](https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads) |
+| [<img src="https://img.itch.zone/aW1hZ2UvNjUxODMzLzM1NDQ4MjYucG5n/original/wRAbGc.png" width="512" alt="Cubuesque">](https://mokauno.itch.io/cubuesque) | [<img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!">](https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads) |
+| Made by *mokauno* | Made by *GA Development* |
+| [itch.io](https://mokauno.itch.io/cubuesque) \| [Forum post](https://forums.armory3d.org/t/cubuesque-project/4057) | [Google Play](https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads) |
 
 ## Community Game-Jam Entries
 
