@@ -18,7 +18,7 @@ Feel welcome to add your own Armory-made games to this list!
 | Snorkel Explorer | Car Escape |
 | --- | --- |
 | [<img src="https://media.blenderartists.org/uploads/default/original/4X/f/7/2/f72559e47206df5ab61eec10adab73b9cb969209.jpeg" width="512" alt="Snorkel Explorer">](https://porchman.itch.io/snorkel-explorer) | [<img src="https://user-images.githubusercontent.com/24539931/158144659-bbbee448-020f-4cc1-acc3-6628469bfca1.jpg" width="512" alt="Car Escape">](https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05/) |
-| Made by *porchman* | Made by *Heiz* |
+| Made by *porchman* | Made by *Hreez* |
 | [itch.io](https://porchman.itch.io/snorkel-explorer) \| [Discourse Thread](https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237) | [Play in Browser](https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05/) |
 
 | Obstacle Roads! | Cubuesque |
