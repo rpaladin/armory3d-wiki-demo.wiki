@@ -5,7 +5,7 @@ Feel welcome to add your own Armory-made games to this list!
 ## Game Categories
 
 * [Published Games](#published-games)
-* [Community Game-Jam Entries](#armory3d-community-game-jam-entries)
+* [Community Game-Jam Entries](#community-game-jam-entries)
 
 ## Published Games
 
