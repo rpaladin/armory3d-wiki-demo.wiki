@@ -1,120 +1,70 @@
-<h1 id="games-made-with-armory">Games Made With Armory3D</h1>
-<p>Feel welcome to add your own Armory-made games to this list!</p>
-<h2 id="game-categories">Game Categories</h2>
-<ul>
-    <li><a href="#published-games">Published Games</a></li>
-    <li><a href="#community-game-jam-entries">Community Game-Jam Entries</a></li>
-</ul>
-<h2 id="published-games">Published Games</h2>
-<!-- Published Games #1-2 -->
-<table>
-  <tr>
-    <th>Offroad Mania</th>
-    <th>Ghost Rush</th>
-  </tr>
-  <tr>
-    <td><a href="https://www.activegamesbox.com/2019/09/17/offroad-mania"><img src="https://activegamesbox.com/wp-content/uploads/2019/09/offroad-mania_01.png" width="512" alt="Offroad Mania"></a></td>
-    <td><a href="https://www.globalgamejam.org/2021/games/ghost-rush-9"><img src="https://ggj.s3.amazonaws.com/styles/game_content__wide/games/screenshots/2021/02/10202/rect923.png?itok=L5CiCMlW&timestamp=1612188996width" width="512" alt="Ghost Rush"></a></td>
-  </tr>
-  <tr>
-    <td>Made by&nbsp;<i>Active Games</i></td>
-    <td>Made by&nbsp;<i>Luiz Kowalski and others</i></td>
-  </tr>
-  <tr>
-    <td><a href="https://store.steampowered.com/app/1222040/Offroad_Mania">Steam</a>&nbsp;|&nbsp;<a href="https://www.activegamesbox.com/2019/09/17/offroad-mania">Website</a></td>
-    <td><a href="https://www.globalgamejam.org/2021/games/ghost-rush-9">Website</a></td>
-  </tr>
-</table>
-<!-- Published Games #3-4 -->
-<table>
-  <tr>
-    <th>Snorkel Explorer</th>
-    <th>Car Escape</th>
-  </tr>
-  <tr>
-    <td><a href="https://porchman.itch.io/snorkel-explorer"><img src="https://media.blenderartists.org/uploads/default/original/4X/f/7/2/f72559e47206df5ab61eec10adab73b9cb969209.jpeg" width="512" alt="Snorkel Explorer"></a></td>
-    <td><a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05"><img src="https://user-images.githubusercontent.com/24539931/158144659-bbbee448-020f-4cc1-acc3-6628469bfca1.jpg" width="512" alt="Car Escape"></a></td>
-  </tr>
-  <tr>
-    <td>Made by&nbsp;<i>porchman</i></td>
-    <td>Made by&nbsp;<i>Hreez</i></td>
-  </tr>
-  <tr>
-    <td><a href="https://porchman.itch.io/snorkel-explorer">itch.io</a>&nbsp;|&nbsp;<a href="https://forums.armory3d.org/t/snorkel-explorer-an-educational-interactive-experience-and-my-first-armory-release/4237">Discourse Thread</a></td>
-    <td><a href="https://yinv9db4fjvimpu2zwvyfw.on.drv.tw/www.carescapecv05">Play in Browser</a></td>
-  </tr>
-</table>
-<!-- Published Games #5-6 -->
-<table>
-  <tr>
-    <th>Cubuesque</th>
-    <th>Obstacle Roads!</th>
-  </tr>
-  <tr>
-    <td><a href="https://mokauno.itch.io/cubuesque"><img src="https://img.itch.zone/aW1hZ2UvNjUxODMzLzM1NDQ4MjYucG5n/original/wRAbGc.png" width="512" alt="Cubuesque"></a></td>
-    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads"><img src="https://lh3.googleusercontent.com/3J3a79tVChvOfRq0qXD3CkH6zI4Q5yhntwSfTPwwpcxwChqNgNzhf3nj8n1c3OpJ8ps=w720-h310" width="512" alt="Obstacle Roads!"></a></td>
-  </tr>
-  <tr>
-    <td>Made by&nbsp;<i>mokauno</i></td>
-    <td>Made by&nbsp;<i>GA Development</i></td>
-  </tr>
-  <tr>
-    <td><a href="https://mokauno.itch.io/cubuesque">itch.io</a>&nbsp;|&nbsp;<a href="https://forums.armory3d.org/t/cubuesque-project/4057">Discourse Thread</a></td>
-    <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
-  </tr>
-</table>
-<h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
-<ul>
-    <li><a href="https://www.itch.io/jam/armory-3d-community-game-jam/results">itch.io</a></li>
-</ul>
-<!-- Community Game Jam Entries #1-2 -->
-<table>
-  <tr>
-    <th>The Grand Cattle Heist (ranked #1)</th>
-    <th>Tic-Tac-Toe (ranked #2)</th>
-  </tr>
-  <tr>
-    <td><a href="https://timodriaan.itch.io/the-grand-cattle-heist"><img src="https://img.itch.zone/aW1nLzU3MzEzNjIucG5n/original/rc02h3.png" width="512" alt="The Grand Cattle Heist"></a></td>
-    <td><a href="https://naxela.itch.io/tic-tac-toe"><img src="https://img.itch.zone/aW1nLzU3NTY2NTUuanBn/original/1EMAsU.jpg" width="512" alt="Tic-Tac-Toe"></a></td>
-  </tr>
-  <tr>
-    <td>Made by&nbsp;<i>timodriaan</i></td>
-    <td>Made by&nbsp;<i>Naxela</i></td>
-  </tr>
-  <tr>
-    <td><a href="https://timodriaan.itch.io/the-grand-cattle-heist">itch.io</a></td>
-    <td><a href="https://naxela.itch.io/tic-tac-toe">itch.io</a></td>
-  </tr>
-</table>
-<!-- Community Game Jam Entries #3-4 -->
-<table>
-  <tr>
-    <th>Space Roads (ranked #3)</th>
-    <th>Sight (ranked #4)</th>
-  </tr>
-  <tr>
-    <td><a href="https://quantumcoderqc.itch.io/space-roads"><img src="https://img.itch.zone/aW1hZ2UvMTAxMjczNi81NzY5NjAxLnBuZw==/original/QOpsXF.png" width="512" alt="Space Roads"></a></td>
-    <td><a href="https://armoryblender.itch.io/sight-the-horror-game"><img src="https://img.itch.zone/aW1hZ2UvMTAwMjAwMi81NzA3NjEzLnBuZw==/original/%2BngoEA.png" width="512" alt="Sight"></a></td>
-  </tr>
-  <tr>
-    <td>Made by&nbsp;<i>QuantumCoderQC</i></td>
-    <td>Made by&nbsp;<i>ArmoryBlender</i></td>
-  </tr>
-  <tr>
-    <td><a href="https://quantumcoderqc.itch.io/space-roads">itch.io</a></td>
-    <td><a href="https://armoryblender.itch.io/sight-the-horror-game">itch.io</a></td>
-  </tr>
-</table>
-<!-- Community Game Jam Entries #5 -->
-<table>
-  <tr>
-    <th>The unknown survivor (ranked #5)</th>
-  </tr>
-  <tr>
-    <td><a href="https://willbotstudios.itch.io/the-unknown-survivor"><img src="https://img.itch.zone/aW1nLzU3NjQ2MDIuanBn/original/8TrAdf.jpg" width="512" alt="The unknown survivor"></a></td>
-  <tr>
-    <td>Made by&nbsp;<i>Willbot Studios</i></td>
-  <tr>
-    <td><a href="https://willbotstudios.itch.io/the-unknown-survivor">itch.io</a></td>
-  </tr>
-</table>
+# Blender Integration
+Armory is directly integrated into Blender as an add-on, so there is no need to leave your favorite 3D software to create awesome games. You can use the workflows you are used to without having to constantly switch between different programs.
+
+![Armory screenshot](https://cdn.discordapp.com/attachments/983073364144963654/983423470429958174/ArmoryInterface.png)
+
+# Render Path
+Armory's render path is designed to work with Blender's material nodes. You can create beautiful materials with ease and choose from a broad range of post-processing effects. Projects can configure multiple render paths so that the optimal one can be selected for the target plaform and hardware. If you need more fine-grained control, you can code your own shaders and even create your own render path from scratch!
+
+![Comparison of screen space reflection parameters](https://github.com/armory3d/armory_wiki_images/raw/master/graphics/se/SSRSearch.gif)
+
+![Celshader driver example](https://github.com/armory3d/driver_celshade_example/raw/master/pic.jpg "Celshader driver example")
+
+Learn more: [Materials](https://github.com/armory3d/armory/wiki/materials) | [Post-Processing](https://github.com/armory3d/armory/wiki/screen-effects)
+
+# Scripting
+For creating the interactive behaviour of your game, you can decide between writing [Haxe](https://haxe.org/) code or using visual scripting in the form of logic nodes. Logic nodes are easy to learn and provide you with a great variety of functionality. Creating your own logic nodes to encapsulate specific functionality is very straightforward.
+
+![Logic node editor](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/tanks/9.jpg)
+
+[Learn more](https://github.com/armory3d/armory/wiki/Introduction-to-Logic-Nodes)
+
+# UI
+Armory comes with its own UI library and a corresponding WYSIWYG editor, making it easy to add user interfaces to your game.
+
+![Armory2D editor](https://github.com/armory3d/armory2d/raw/master/img.jpg)
+
+[Learn more](https://github.com/armory3d/armory2d)
+
+# Cross-Platform Support
+Thanks to the underlying [Kha](http://kha.tech/) framework, Armory runs almost everywhere! Whether you want to target desktop computers, browsers, mobile phones or consoles, Armory can export your game to those platforms. By the way, you can try out the Armory examples and templates directly in your browser: [Armory Examples Browser](https://armory3d.github.io/armory_examples_browser/).
+
+![Armory exporter panel](https://github.com/armory3d/armory_wiki_images/raw/master/getting_started/playground/13.jpg)
+
+# Physics
+Armory makes use of the Bullet physics engine to simulate all kinds of dynamic movements. It can also be configured to use the Oimo physics engine instead.
+
+Notable features:
+- Rigid body simulation
+- Soft body simulation
+- Ragdoll simulation
+- Ray casting
+- Collision groups
+- Simulation of breaking/fractured meshes
+
+[Learn more](https://github.com/armory3d/armory/wiki/physics)
+
+# Navigation
+Add believable NPC behaviour to your game by letting actors move on navigation meshes. Armory uses the Recast navigation system but can be configured to use any other navigation engine.
+
+[Learn more](https://github.com/armory3d/armory/wiki/navmesh)
+
+# Particles
+Armory supports both emitter and hair particle systems that can be used to create stunning visual effects or grassy landscapes for example. Internally, GPU instancing is used to achieve the best possible performance.
+
+# Animation
+- Keyframes
+- Armatures using GPU skinning (is that true?)
+- Shape Keys
+- Tilesheets
+
+# Lighting
+- Light Mapping
+- Area Lights using Linearly Transformed Cosines (LTC)
+- Reflection Probes
+- IES textures
+
+![IES lights](https://cdn.discordapp.com/attachments/983073364144963654/983423470882939030/ArmoryIESLights.png)
+
+# Free and Open Source
+Armory is completely free and its source code is available on [GitHub](https://github.com/armory3d/armory). You need to change something specific to your game in the engine? It couldn't be more easy. You don't know how exactly something works and the documentation is unclear? You can easily look it up! Armory uses a [permissive license](https://github.com/armory3d/armory/blob/master/LICENSE.md) and compared to another well-known Blender game engine your games aren't restricted by the GNU GPL license.
