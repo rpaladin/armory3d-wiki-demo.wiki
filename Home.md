@@ -78,7 +78,7 @@
     <td>Made by&nbsp;<i>GA Development</i></td>
   </tr>
   <tr>
-		<td><a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></td>
+		<td><a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></td>
     <td><a href="https://play.google.com/store/apps/details?id=com.gadevelopment.obstacleroads">Google Play</a></td>
   </tr>
 </table>
@@ -91,13 +91,13 @@
   <tr>
 		<td><a href="https://dzynek.pl/games-online/22-retro-asteroid-armory3d"><img src="https://www.dzynek.pl/images/games/RetroAsteroid.jpg" width="512" alt="Retro Asteroid"></a></td>
 		<td><a href="https://officernickwilde.itch.io/spaceshippingpong"><img src="https://i.imgur.com/Y5yqQhw.png" width="512" alt="Space Ship Ping Pong"></a></td>
-		<tr>
-			<td>Made by&nbsp;<i>Dzynek Studio</i></td>
-			<td>Made by&nbsp;<i>officernickwilde</i></td>
-  <tr>
-    <td><a href="https://dzynek.itch.io/different-shape-3d">itch.io</a></td>
+	<tr>
+	<td>Made by&nbsp;<i>Dzynek Studio</i></td>
+	<td>Made by&nbsp;<i>officernickwilde</i></td>
+	<tr>
 		<td><a href="https://dzynek.pl/games-online/22-retro-asteroid-armory3d">dzynek.pl</a></td>
-  </tr>
+		<td><a href="https://officernickwilde.itch.io/spaceshippingpong">itch.io</a></td>
+	</tr>
 </table>
 <h2 id="community-game-jam-entries">Community Game-Jam Entries</h2>
 <ul>
